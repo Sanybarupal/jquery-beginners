@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Custom Plugin</title>
+</head>
+<body>
+
+<h2 id="title">Hello Boss</h2>
+<button id="btn">Apply Plugin</button>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+(function($){
+   $.fn.greenText = function(){
+      this.css("color","green");
+      return this;
+   };
+})(jQuery);
+
+$(function(){
+   $("#btn").click(function(){
+      $("#title").greenText();
+   });
+});
+</script>
+
+</body>
+</html>

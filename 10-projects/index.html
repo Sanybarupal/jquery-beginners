@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To-Do App</title>
+    <style>
+        .done {
+            text-decoration: line-through;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+<h2>To-Do List</h2>
+
+<input type="text" id="task" placeholder="Enter Task">
+<button id="add">Add</button>
+
+<ul id="list"></ul>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$(function(){
+
+    // Add Task
+    $("#add").click(function(){
+        let value = $("#task").val();
+
+        if(value !== ""){
+            $("#list").append(
+                "<li>" + value + 
+                " <button class='delete'>X</button></li>"
+            );
+            $("#task").val("");
+        }
+    });
+
+    // Mark Done
+    $("#list").on("click","li",function(){
+        $(this).toggleClass("done");
+    });
+
+    // Delete Task
+    $("#list").on("click",".delete",function(e){
+        e.stopPropagation();
+        $(this).parent().remove();
+    });
+
+});
+</script>
+
+</body>
+</html>

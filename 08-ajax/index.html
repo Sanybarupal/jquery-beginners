@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery AJAX</title>
+</head>
+<body>
+
+<button id="load">Load Data</button>
+<div id="box"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$(function(){
+
+    $("#load").click(function(){
+
+        $.get("https://jsonplaceholder.typicode.com/users/1", function(data){
+            $("#box").html(
+                "<h3>" + data.name + "</h3>" +
+                "<p>" + data.email + "</p>"
+            );
+        });
+
+    });
+
+});
+</script>
+
+</body>
+</html>

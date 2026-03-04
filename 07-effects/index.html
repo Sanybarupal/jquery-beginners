@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Effects</title>
+    <style>
+        #box {
+            width: 200px;
+            height: 200px;
+            background: green;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+
+<button id="hide">Hide</button>
+<button id="show">Show</button>
+<button id="animate">Animate</button>
+
+<div id="box"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$(function(){
+
+    $("#hide").click(function(){
+        $("#box").fadeOut();
+    });
+
+    $("#show").click(function(){
+        $("#box").fadeIn();
+    });
+
+    $("#animate").click(function(){
+        $("#box").animate({
+            left: "200px",
+            opacity: 0.5
+        }, 1000);
+    });
+
+});
+</script>
+
+</body>
+</html>

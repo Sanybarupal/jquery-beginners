@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Methods</title>
+</head>
+<body>
+
+<h2 id="title">Original Title</h2>
+
+<input type="text" id="name" placeholder="Enter Name">
+<button id="btn">Update</button>
+
+<ul id="list">
+    <li>Item 1</li>
+</ul>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$(function(){
+
+    $("#btn").click(function(){
+
+        // Change text
+        $("#title").text("Welcome Boss");
+
+        // Get input value
+        let username = $("#name").val();
+
+        // Add list item
+        $("#list").append("<li>" + username + "</li>");
+
+    });
+
+});
+</script>
+
+</body>
+</html>

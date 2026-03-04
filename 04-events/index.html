@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Events</title>
+</head>
+<body>
+
+<h2 id="title">Hello Boss</h2>
+<button id="btn">Click Me</button>
+
+<input type="text" id="name" placeholder="Enter Name">
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$(function(){
+
+    $("#btn").click(function(){
+        $("#title").text("Button Clicked!");
+    });
+
+    $("#name").focus(function(){
+        $(this).css("background","yellow");
+    });
+
+    $("#name").blur(function(){
+        $(this).css("background","white");
+    });
+
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation</title>
+    <style>
+        .active {
+            color: white;
+            background: green;
+        }
+    </style>
+</head>
+<body>
+
+<ul id="list">
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li>
+</ul>
+
+<button id="btn">Toggle Active</button>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$(function(){
+
+    $("#btn").click(function(){
+        $("li").eq(1).toggleClass("active");
+    });
+
+});
+</script>
+
+</body>
+</html>

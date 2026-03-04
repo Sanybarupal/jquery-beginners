@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Selectors</title>
+</head>
+<body>
+
+<h1 id="title">Hello Boss</h1>
+<p class="text">Paragraph 1</p>
+<p class="text">Paragraph 2</p>
+<div>
+   <p>Inside Div</p>
+</div>
+
+<button id="btn">Apply Style</button>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$(function(){
+
+    $("#btn").click(function(){
+
+        $("#title").css("color","red");
+
+        $(".text").css("background","yellow");
+
+        $("div p").css("color","blue");
+
+    });
+
+});
+</script>
+
+</body>
+</html>
